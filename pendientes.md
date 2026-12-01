@@ -2,3 +2,4 @@
 - Aprender Git
 - Crear mi cuenta de GitHub
 - Tarea a medias (borrador)
+- Revisar documentación de GitHub
